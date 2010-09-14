@@ -1,1 +1,6 @@
-Welcome to the OpenColorIO wiki!
+All information on OpenColorIO can be found at our Google Group,
+<a href="http://groups.google.com/group/ocio-dev">http://groups.google.com/group/ocio-dev</a>
+
+Also see 
+<a href="https://github.com/jeremyselan/ocio-configs">https://github.com/jeremyselan/ocio-configs</a>
+for more interesting color configurations.
