@@ -37,11 +37,11 @@ user-viewing-lut-input.ocio
 user-viewing-lut-merged.ocio
 ============================
 
-The primary differences is that the new color space is added at the bottom of the base colorspaces section and the new view is added as the first element in the ```sRGB - Display``` section.  The search_path includes the local (aka working) directory.  The assumption is that the user's LUT file will be in the same directory as the merged config file.  The name and description are updated to prevent any confusion with the merged config and the official CG config.
+The primary differences is that the new color space is added at the top of the base colorspaces section and the new view is added as the first element in the ```sRGB - Display``` section.  The search_path includes the local (aka working) directory.  The assumption is that the user's LUT file will be in the same directory as the merged config file.  The name and description are updated to prevent any confusion with the merged config and the official CG config.
 
 Diff of base and merged configs::
 
-    % diff user-viewing-lut-base.ocio user-viewing-lut-merged.ocio 
+    % diff user-viewing-lut-base.ocio user-viewing-lut-merged.ocio
     5c5
     < search_path: ""
     ---
@@ -62,9 +62,7 @@ Diff of base and merged configs::
     >   - Viewing LUT for our current show
     39a36
     >     - !<View> {name: Custom show LUT, colorspace: srgb_show_lut}
-    466a464,473
-    > 
-    >   - !<ColorSpace>
+    190a188,197
     >     name: srgb_show_lut
     >     description: |
     >       Show LUT converting ACEScct to sRGB.
@@ -73,3 +71,5 @@ Diff of base and merged configs::
     >       children:
     >         - !<ColorSpaceTransform> {src: ACES2065-1, dst: ACEScct}
     >         - !<FileTransform> {src: acescct_to_srgb_showname.cube, interpolation: tetrahedral}
+    > 
+    >   - !<ColorSpace>
