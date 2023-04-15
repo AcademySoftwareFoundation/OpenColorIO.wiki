@@ -1,4 +1,4 @@
-grading-space-roles-base.ocio
+grading-space-roles-base.ocio   (with thanks to Kevin Wheatley!)
 
 .. code-block:: yaml
 
