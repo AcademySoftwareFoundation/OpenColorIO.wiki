@@ -1,4 +1,4 @@
-grading-space-roles-base.ocio
+grading-space-looks-base.ocio
 
 .. code-block:: yaml
 
@@ -57,7 +57,7 @@ grading-space-roles-base.ocio
             - !<FileTransform> {src: show_lut.cube, interpolation: tetrahedral}
 
 
-grading-space-roles-input.ocio
+grading-space-looks-input.ocio
 
 .. code-block:: yaml
 
