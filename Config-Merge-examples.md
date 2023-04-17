@@ -11,3 +11,5 @@ Each of the below examples is intended to illustrate one of the use-cases for me
 * [[Adding a user viewing LUT|Adding a user viewing LUT]] -- A novice user has been given an sRGB viewing LUT and wants to add it to the ACES CG config.
 
 * [[Adding a user viewing Look|Adding a user viewing Look]] -- A novice user has been given an ASC CDL grade and wants to add new views with it to the SDR displays in the ACES CG config.
+
+* [[Adding app-required color spaces (ref spaces differ)|Adding app-required color spaces (ref spaces differ)]] -- An application needs to add its required color spaces to a user's config.  This is an example where the reference spaces of the two configs differ.
