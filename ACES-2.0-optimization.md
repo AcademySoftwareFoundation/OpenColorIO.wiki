@@ -21,8 +21,14 @@ The ocioperf tool outputs three durations:
 
 I propose we use the second (middle) value from the result "Process the complete image (in place)", for consistency.
 
-BRANCH: OCIO 2.4.1
+| Branch | Hardware | ACES2/ACES1 | ACES 2 | ACES 1 | Submitted by | Date |
+|--------|----------|-------------|--------|--------|--------------|------|
+| 2.4.1 | M1 Pro CPU, ARM build | 7.8 | 4027 ms | 515 ms | Doug | 2025-01-18 |
+| 2.4.1 | M1 Pro CPU, x86 build (Rosetta) | 8.3 | 5935 ms | 714 ms | Doug | 2025-01-18 |
+| 2025-01-22 4eaa012 | M1 Ultra (ARM?) | | 3448 ms | 504 ms | Nick | 2025-01-23 |
 
+
+BRANCH: OCIO 2.4.1
 1. MacbookPro, M1 Pro CPU, ARM build -- [ACES2 = 4027 ms, ACES1 = 515 ms, ratio = 7.8]
 2. MacbookPro, M1 Pro CPU, x86 build (Rosetta) -- [ACES2 = 5935 ms, ACES1 = 714 ms, ratio = 8.3]
 
