@@ -9,3 +9,5 @@ Here are some of the current initiatives that you may be interested in:
 * [[Caches and cache IDs in OpenColorIO|Caches and cache IDs in OpenColorIO]]
 
 * [[Config Merge examples|Config Merge examples]]
+
+* [[ACES 2.0 optimization|ACES 2.0 optimization]]
