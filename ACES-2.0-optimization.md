@@ -25,13 +25,13 @@ I propose we use the second (middle) value from the result "Process the complete
 |--------|----------|-------------|--------|--------|--------------|------|
 | 2.4.1 | M1 Pro, ARM build clang 16| 7.8 | 4027 ms | 515 ms | Doug | 2025-01-18 |
 | 2.4.1 | M1 Pro, x86 build (Rosetta) clang 16 | 8.3 | 5935 ms | 714 ms | Doug | 2025-01-18 |
-| 2.4.1 | M1 Ultra (ARM build?) clang 14 | 8.0 | 4049 ms | 504 ms | Nick | 2025-01-23 |
-| 2025-01-22 Kevin 4eaa012 | M1 Ultra (ARM build?) clang 14 | 6.8 | 3448 ms | 504 ms | Nick | 2025-01-23 |
-| 2.4.1 | M2 Pro (ARM build?) clang 14 | 7.9 | 3764 ms | 475 ms | Nick | 2025-01-23 |
-| 2025-01-22 Kevin 4eaa012 | M2 Pro (ARM build?) clang 14 | 6.5 | 3146 ms | 481 ms | Nick | 2025-01-23 |
 | 2.4.1 | Intel i9 MacbookPro clang 16 | 5.2 | 4760 ms | 921 ms | Remi | 2025-01-24 |
 | 2025-01-22 Kevin 4eaa012 | Intel i9 MacbookPro clang 16 | 4.5 | 4111 ms | 919 ms | Remi | 2025-01-24 |
 | 2.4.1 | AMD Epyc Linux gcc 11.2 | 4.2 | 3833 ms | 908 ms | Remi | 2025-01-24 |
 | 2025-01-22 Kevin 4eaa012 | AMD Epyc Linux gcc 11.2 | 3.7 | 3079 ms | 822 ms | Remi | 2025-01-24 |
 | 2.4.1 | Xeon E5 Windows VS 2022 | 1.8 | 8565 ms | 4704 ms | Remi | 2025-01-24 |
 | 2025-01-22 Kevin 4eaa012 | Xeon E5 Windows VS 2022 | 1.5 | 7064 ms | 4717 ms | Remi | 2025-01-24 |
+| 2.4.1 | M1 Ultra ARM build clang 14 | 8.0 | 4059 ms | 509 ms | Nick | 2025-01-27 |
+| 2025-01-27 Kevin 874ba32 | M1 Ultra ARM build clang 14 | 6.7 | 3458 ms | 520 ms | Nick | 2025-01-27 |
+| 2.4.1 | M2 Pro ARM build clang 14 | 7.9 | 3741 ms | 472 ms | Nick | 2025-01-27 |
+| 2025-01-27 Kevin 874ba32 | M2 Pro ARM build clang 14 | 6.5 | 3110 ms | 477 ms | Nick | 2025-01-27 |
