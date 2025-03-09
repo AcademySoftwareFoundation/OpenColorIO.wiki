@@ -35,3 +35,9 @@ I propose we use the second (middle) value from the result "Process the complete
 | 2025-01-27 Kevin 874ba32 | M1 Ultra ARM build clang 14 | 6.7 | 3458 ms | 520 ms | Nick | 2025-01-27 |
 | 2.4.1 | M2 Pro ARM build clang 14 | 7.9 | 3741 ms | 472 ms | Nick | 2025-01-27 |
 | 2025-01-27 Kevin 874ba32 | M2 Pro ARM build clang 14 | 6.5 | 3110 ms | 477 ms | Nick | 2025-01-27 |
+| commit 54ddec8 | M1 Pro, ARM build clang 16| 5.8 | 2972 ms | 511 ms | Doug | 2025-03-08 |
+| commit 54ddec8 | M1 Pro, x86 build (Rosetta) clang 16| 6.5 | 4593 ms | 721 ms | Doug | 2025-03-08 |
+| commit 54ddec8 | AMD EPYC 7V12, Windows VS 2022| 3.0 | 4871 ms | 1226 ms | Doug | 2025-03-08 |
+| commit 54ddec8 | AMD EPYC 7V12, Ubuntu gcc 11.4| 3.6 | 3925 ms | 1099 ms | Doug | 2025-03-08 |
+
+
