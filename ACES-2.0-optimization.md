@@ -46,5 +46,7 @@ The GPU is harder to profile and requires use of something like Nvidia Nsight to
 
 Here are some results comparing the release candidate to OCIO 2.4.1:
 
-Éric Renaud-Houde -- Windows, HLSL, measured speedup: 26%.
-Cuneyt Ozdas -- MacOS, GLSL, measured speedup: 35-40%.
+| OS | Shading language | Speed-up | Submitted by | Date |
+|----|------------------|----------|--------------|------|
+| Windows | HLSL | 26% | Éric Renaud-Houde | 2025-03-04 |
+| macOS | GLSL | 35-40% | Cuneyt Ozdas | 2025-03-08 |
