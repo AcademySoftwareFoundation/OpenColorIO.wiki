@@ -40,4 +40,11 @@ I propose we use the second (middle) value from the result "Process the complete
 | commit 54ddec8 | AMD EPYC 7V12, Windows VS 2022| 3.0 | 4871 ms | 1226 ms | Doug | 2025-03-08 |
 | commit 54ddec8 | AMD EPYC 7V12, Ubuntu gcc 11.4| 3.6 | 3925 ms | 1099 ms | Doug | 2025-03-08 |
 
+### GPU benchmarks
 
+The GPU is harder to profile and requires use of something like Nvidia Nsight tools or Apple's similar tools in XCode.
+
+Here are some results comparing the release candidate to OCIO 2.4.1:
+
+Éric Renaud-Houde -- Windows, HLSL, measured speedup: 26%.
+Cuneyt Ozdas -- MacOS, GLSL, measured speedup: 35-40%.
