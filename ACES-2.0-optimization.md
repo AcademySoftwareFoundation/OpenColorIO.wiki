@@ -40,6 +40,13 @@ I propose we use the second (middle) value from the result "Process the complete
 | commit 54ddec8 | AMD EPYC 7V12, Windows VS 2022| 3.0 | 4871 ms | 1226 ms | Doug | 2025-03-08 |
 | commit 54ddec8 | AMD EPYC 7V12, Ubuntu gcc 11.4| 3.6 | 3925 ms | 1099 ms | Doug | 2025-03-08 |
 
+| commit b75747 | Xeon E5 Windows VS 2022 | 3.7 | 5852 ms | 1566 ms | Remi | 2025-03-10 |
+| main | Xeon E5 Windows VS 2022 | 5 | 7740 ms | 1546 ms | Remi | 2025-03-10 |
+| commit b75747 | Intel i9 MacbookPro clang 16 | 3.9 | 4312 ms | 1103 ms | Remi | 2025-03-10 |
+| main | Intel i9 MacbookPro clang 16. | 4.5 | 5031 ms | 1106 ms | Remi | 2025-03-10 |
+| commit b75747 | AMD Epyc Linux gcc 11.2 | 3.6 | 2910 ms | 795 ms | Remi | 2025-03-10 |
+| main | AMD Epyc Linux gcc 11.2 | 4.7 | 3806 ms | 811 ms | Remi | 2025-03-10 |
+
 ### GPU benchmarks
 
 The GPU is harder to profile and requires use of something like Nvidia Nsight tools or Apple's similar tools in XCode.
@@ -50,3 +57,10 @@ Here are some results comparing the release candidate to OCIO 2.4.1:
 |----|------------------|----------|--------------|------|
 | Windows | HLSL | 26% | Éric Renaud-Houde | 2025-03-04 |
 | macOS | GLSL | 35-40% | Cuneyt Ozdas | 2025-03-08 |
+
+Here are some results comparing the release candidate to main (as of March 10 2025):
+
+| OS | Shading language | Speed-up | Submitted by | Date |
+|----|------------------|----------|--------------|------|
+| Windows | HLSL | 22% | Remi Achard | 2025-03-10 |
+| macOS | GLSL | 23% | Remi Achard | 2025-03-10 |
