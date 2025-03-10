@@ -62,4 +62,4 @@ Here are some results comparing the release candidate to main (as of March 10 20
 | OS | Shading language | Speed-up | Submitted by | Date |
 |----|------------------|----------|--------------|------|
 | Windows | HLSL | 22% | Remi Achard | 2025-03-10 |
-| macOS | GLSL | 23% | Remi Achard | 2025-03-10 |
+| macOS | MSL | 23% | Remi Achard | 2025-03-10 |
