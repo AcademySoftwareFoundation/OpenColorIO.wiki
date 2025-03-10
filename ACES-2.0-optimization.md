@@ -39,7 +39,6 @@ I propose we use the second (middle) value from the result "Process the complete
 | commit 54ddec8 | M1 Pro, x86 build (Rosetta) clang 16| 6.5 | 4593 ms | 721 ms | Doug | 2025-03-08 |
 | commit 54ddec8 | AMD EPYC 7V12, Windows VS 2022| 3.0 | 4871 ms | 1226 ms | Doug | 2025-03-08 |
 | commit 54ddec8 | AMD EPYC 7V12, Ubuntu gcc 11.4| 3.6 | 3925 ms | 1099 ms | Doug | 2025-03-08 |
-
 | commit b75747 | Xeon E5 Windows VS 2022 | 3.7 | 5852 ms | 1566 ms | Remi | 2025-03-10 |
 | main | Xeon E5 Windows VS 2022 | 5 | 7740 ms | 1546 ms | Remi | 2025-03-10 |
 | commit b75747 | Intel i9 MacbookPro clang 16 | 3.9 | 4312 ms | 1103 ms | Remi | 2025-03-10 |
