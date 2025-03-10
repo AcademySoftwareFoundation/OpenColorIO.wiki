@@ -42,7 +42,7 @@ I propose we use the second (middle) value from the result "Process the complete
 | commit b75747 | Xeon E5 Windows VS 2022 | 3.7 | 5852 ms | 1566 ms | Remi | 2025-03-10 |
 | main | Xeon E5 Windows VS 2022 | 5 | 7740 ms | 1546 ms | Remi | 2025-03-10 |
 | commit b75747 | Intel i9 MacbookPro clang 16 | 3.9 | 4312 ms | 1103 ms | Remi | 2025-03-10 |
-| main | Intel i9 MacbookPro clang 16. | 4.5 | 5031 ms | 1106 ms | Remi | 2025-03-10 |
+| main | Intel i9 MacbookPro clang 16 | 4.5 | 5031 ms | 1106 ms | Remi | 2025-03-10 |
 | commit b75747 | AMD Epyc Linux gcc 11.2 | 3.6 | 2910 ms | 795 ms | Remi | 2025-03-10 |
 | main | AMD Epyc Linux gcc 11.2 | 4.7 | 3806 ms | 811 ms | Remi | 2025-03-10 |
 
