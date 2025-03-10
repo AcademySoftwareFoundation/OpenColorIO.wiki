@@ -50,16 +50,11 @@ I propose we use the second (middle) value from the result "Process the complete
 
 The GPU is harder to profile and requires use of something like Nvidia Nsight tools or Apple's similar tools in XCode.
 
-Here are some results comparing the release candidate to OCIO 2.4.1:
-
-| OS | Shading language | Speed-up | Submitted by | Date |
-|----|------------------|----------|--------------|------|
-| Windows | HLSL | 26% | Éric Renaud-Houde | 2025-03-04 |
-| macOS | GLSL | 35-40% | Cuneyt Ozdas | 2025-03-08 |
-
 Here are some results comparing the release candidate to main (as of March 10 2025):
 
 | OS | Shading language | Speed-up | Submitted by | Date |
 |----|------------------|----------|--------------|------|
+| Windows | HLSL | 26% | Éric Renaud-Houde | 2025-03-04 |
+| macOS | MSL | 35-40% | Cuneyt Ozdas | 2025-03-08 |
 | Windows | HLSL | 22% | Remi Achard | 2025-03-10 |
 | macOS | MSL | 23% | Remi Achard | 2025-03-10 |
