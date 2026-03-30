@@ -2,4 +2,4 @@ There is increasing interest in how to insert Gaussian Splats (3DGS) into VFX pi
 
 Work has been done in the area of Neural Radiance Fields (Nerfs) to update the loss function to allow training with a rendering model that uses linear values and it is anticipated that similar work will eventually find its way into commonly used Gaussian Splat fitting software. In the meantime, however, using existing Gaussian Splats in VFX is not straight-forward. This graphic illustrates various approaches to the problem. It assumes that the 3DGS file is rendered separately from a more traditional CG scene it is intended to be used in and then the two are composited together.
 
-<img width="2072" height="2558" alt="gs-color-space-issues-rev4" src="https://github.com/user-attachments/assets/b463087f-4c66-4dd8-8a39-e7a329f2bdb9" />
+<img width="2072" alt="gs-color-space-issues-rev4" src="https://github.com/user-attachments/assets/b463087f-4c66-4dd8-8a39-e7a329f2bdb9" />
